@@ -32,7 +32,7 @@ type OutboundTransformedItem =
   OutboundTransformerPlaylists |
   OutboundTransformedVideos
 
-type OutboundTransformer = (formFieldValues: initialFormStates, docId: number | string) => OutboundTransformedItem
+type OutboundTransformer = (formFieldValues: initialFormStates, docId: number | string | null) => OutboundTransformedItem
 
 
 

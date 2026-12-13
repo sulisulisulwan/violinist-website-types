@@ -15,3 +15,9 @@ export type BlogItemMYSQL = {
   dateLastModified: string
   components: string
 }
+
+export type IncomingBlogItemMYSQL = {
+  id: number | null
+  title: string
+  components: string
+}

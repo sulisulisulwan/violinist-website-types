@@ -10,6 +10,17 @@ export type DateRangeAPI = {
 }
 
 export type EventGroupAPI = {
+  id: number
+  dateRange: DateRangeAPI
+  type: string
+  venue: string
+  presenter: string
+  artists: EventGroupArtistAPI[]
+  program: EventGroupProgramAPI[]
+  eventDates: EventListingAPI[]
+}
+
+export type IncomingEventGroupAPI = {
   id: number | null
   dateRange: DateRangeAPI
   type: string
@@ -44,6 +55,14 @@ export type EventGroupArtistAPI = {
 }
 
 export type EventListingAPI = {
+  id: number
+  dateTime: string
+  location: EventLocationAPI
+  eventGroupingId: number
+  link: string
+}
+
+export type IncomingEventListingAPI = {
   id: number | null
   dateTime: string
   location: EventLocationAPI

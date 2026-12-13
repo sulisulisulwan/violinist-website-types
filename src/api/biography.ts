@@ -22,3 +22,9 @@ export type BiographyItemAPI = {
   name: string
   components: ParsedHTMLComponent[]
 }
+
+export type IncomingBiographyItemAPI = {
+  id: number | null
+  name: string
+  components: ParsedHTMLComponent[]
+}

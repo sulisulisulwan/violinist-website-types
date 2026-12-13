@@ -18,7 +18,7 @@ export type LongShortFormBioMYSQL = {
 }
 
 export type BiographyItemAPI = {
-  id: number
+  id: number | null
   name: string
   components: ParsedHTMLComponent[]
 }

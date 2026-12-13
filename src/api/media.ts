@@ -6,7 +6,7 @@ export type MediaData = {
 }
 
 export type PlaylistItemAPI = {
-  id: number
+  id: number | null
   name: string
   playlistTracks: PlaylistTrackAPI[]
 }
@@ -24,13 +24,13 @@ export type PlaylistTrackMYSQL = {
 }
 
 export type PlaylistTrackAPI = { 
-  id: number, 
+  id: number | null, 
   audioTrackId: number, 
   playlistId: number 
 }
 
 export type PhotoDataAPI = {
-  id: number,
+  id: number | null,
   src: string,
   croppedSrc: string,
   originalFileName: string,
@@ -49,7 +49,7 @@ export type PhotoDataMYSQL = {
 }
 
 export type VideoDataAPI = {
-  id: number
+  id: number | null
   youtubeCode: string
   thumbnail_id: number
   caption: string
@@ -63,7 +63,7 @@ export type VideoDataMYSQL = {
 }
 
 export type AudioTrackDataAPI = {
-  id: number
+  id: number | null
   src: string
   author: string
   title: string

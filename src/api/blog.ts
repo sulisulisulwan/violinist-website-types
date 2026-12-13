@@ -1,7 +1,7 @@
 import { ParsedHTMLComponent } from "./sharedTypes"
 
 export type BlogItemAPI = {
-  id: number
+  id: number | null
   title: string
   dateCreated: string
   dateLastModified: string

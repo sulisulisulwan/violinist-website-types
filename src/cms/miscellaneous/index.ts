@@ -58,7 +58,7 @@ type formTypes =
   'mediaTabVideos' | 
   'photos' |
   'playlists' | 
-  'programs'
+  'programs' | 'videos'
 
 export {
   CMSEventGroupDateRange,

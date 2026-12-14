@@ -8,7 +8,7 @@ export type MediaData = {
 export type IncomingPlaylistItemAPI = {
   id: number | null
   name: string
-  playlistTracks: PlaylistTrackAPI[]
+  playlistTracks: IncomingPlaylistTrackAPI[]
 }
 
 export type PlaylistItemAPI = {

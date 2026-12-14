@@ -5,15 +5,34 @@ export type MediaData = {
   playlists: PlaylistItemAPI[]
 }
 
-export type PlaylistItemAPI = {
+export type IncomingPlaylistItemAPI = {
   id: number | null
   name: string
   playlistTracks: PlaylistTrackAPI[]
 }
 
+export type PlaylistItemAPI = {
+  id: number
+  name: string
+  playlistTracks: PlaylistTrackAPI[]
+}
+
+
 export type PlaylistItemMYSQL = {
   id: number
   name: string
+}
+
+export type IncomingPlaylistTrackAPI = { 
+  id: number | null, 
+  audioTrackId: number, 
+  playlistId: number 
+}
+
+export type PlaylistTrackAPI = { 
+  id: number, 
+  audioTrackId: number, 
+  playlistId: number 
 }
 
 export type PlaylistTrackMYSQL = { 
@@ -23,28 +42,16 @@ export type PlaylistTrackMYSQL = {
   position: number
 }
 
-export type PlaylistTrackAPI = { 
-  id: number, 
-  audioTrackId: number, 
-  playlistId: number 
-}
-
-export type IncomingPlaylistTrackAPI = { 
-  id: number | null, 
-  audioTrackId: number, 
-  playlistId: number 
-}
-
-export type PhotoDataAPI = {
-  id: number,
+export type IncomingPhotoDataAPI = {
+  id: number | null,
   src: string,
   croppedSrc: string,
   originalFileName: string,
   originalCroppedFileName: string,
 }
 
-export type IncomingPhotoDataAPI = {
-  id: number | null,
+export type PhotoDataAPI = {
+  id: number,
   src: string,
   croppedSrc: string,
   originalFileName: string,
@@ -62,15 +69,14 @@ export type PhotoDataMYSQL = {
   alt: string
 }
 
-export type VideoDataAPI = {
-  id: number
+export type IncomingVideoDataAPI = {
+  id: number | null
   youtubeCode: string
   thumbnail_id: number
   caption: string
 }
-
-export type IncomingVideoDataAPI = {
-  id: number | null
+export type VideoDataAPI = {
+  id: number
   youtubeCode: string
   thumbnail_id: number
   caption: string
@@ -83,16 +89,16 @@ export type VideoDataMYSQL = {
   caption: string
 }
 
-export type AudioTrackDataAPI = {
-  id: number
+export type IncomingAudioTrackDataAPI = {
+  id: number | null
   src: string
   author: string
   title: string
   originalFileName: string
 }
 
-export type IncomingAudioTrackDataAPI = {
-  id: number | null
+export type AudioTrackDataAPI = {
+  id: number
   src: string
   author: string
   title: string

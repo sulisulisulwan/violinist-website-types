@@ -29,6 +29,15 @@ import {
   PlaylistTrackMYSQL,
   VideoDataAPI,
   VideoDataMYSQL,
+  IncomingBiographyItemAPI,
+  IncomingBlogItemAPI,
+  IncomingEventGroupAPI,
+  IncomingEventListingAPI,
+  IncomingAudioTrackDataAPI,
+  IncomingPhotoDataAPI,
+  IncomingPlaylistItemAPI,
+  IncomingPlaylistTrackAPI,
+  IncomingVideoDataAPI,
 } from './api'
 
 import {
@@ -103,6 +112,15 @@ export {
   PlaylistTrackMYSQL,
   VideoDataAPI,
   VideoDataMYSQL,
+  IncomingBiographyItemAPI,
+  IncomingBlogItemAPI,
+  IncomingEventGroupAPI,
+  IncomingEventListingAPI,
+  IncomingAudioTrackDataAPI,
+  IncomingPhotoDataAPI,
+  IncomingPlaylistItemAPI,
+  IncomingPlaylistTrackAPI,
+  IncomingVideoDataAPI,
 
   //CMS
   audioFormFieldStateIF,

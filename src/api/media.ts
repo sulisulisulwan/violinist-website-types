@@ -53,6 +53,7 @@ export type IncomingPhotoDataAPI = {
 export type PhotoDataAPI = {
   id: number,
   src: string,
+  photoCred: string
   croppedSrc: string,
   originalFileName: string,
   originalCroppedFileName: string,

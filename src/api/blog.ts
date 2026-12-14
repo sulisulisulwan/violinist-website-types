@@ -7,17 +7,16 @@ export type BlogItemAPI = {
   dateLastModified: string
   components: ParsedHTMLComponent[]
 }
+export type IncomingBlogItemAPI = {
+  id: number | null
+  title: string
+  components: string
+}
 
 export type BlogItemMYSQL = {
   id: number
   title: string
   dateCreated: string
   dateLastModified: string
-  components: string
-}
-
-export type IncomingBlogItemMYSQL = {
-  id: number | null
-  title: string
   components: string
 }

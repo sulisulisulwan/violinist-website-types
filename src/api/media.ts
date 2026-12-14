@@ -26,7 +26,7 @@ export type PlaylistItemMYSQL = {
 export type IncomingPlaylistTrackAPI = { 
   id: number | null, 
   audioTrackId: number, 
-  playlistId: number 
+  playlistId: number | null
 }
 
 export type PlaylistTrackAPI = { 

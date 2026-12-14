@@ -28,7 +28,7 @@ export type IncomingEventGroupAPI = {
   presenter: string
   artists: EventGroupArtistAPI[]
   program: EventGroupProgramAPI[]
-  eventDates: EventListingAPI[]
+  eventDates: IncomingEventListingAPI[]
 }
 
 export type EventGroupMYSQL = {

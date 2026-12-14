@@ -46,7 +46,7 @@ import {
   IncomingPlaylistTrackAPI,
   PlaylistTrackAPI,
   PlaylistTrackMYSQL,
-  IncomingVideoDataAPI,
+  IncomingPostVideoDataAPI,
   VideoDataAPI,
   VideoDataMYSQL,
 } from './media'
@@ -60,7 +60,7 @@ export {
   IncomingPhotoDataAPI,
   IncomingPlaylistItemAPI,
   IncomingPlaylistTrackAPI,
-  IncomingVideoDataAPI,
+  IncomingPostVideoDataAPI,
   ApiResponse,
   HTMLTag,
   ParsedHTMLComponent,

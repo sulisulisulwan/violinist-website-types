@@ -37,7 +37,7 @@ import {
   IncomingPhotoDataAPI,
   IncomingPlaylistItemAPI,
   IncomingPlaylistTrackAPI,
-  IncomingVideoDataAPI,
+  IncomingPostVideoDataAPI,
 } from './api'
 
 import {
@@ -120,7 +120,7 @@ export {
   IncomingPhotoDataAPI,
   IncomingPlaylistItemAPI,
   IncomingPlaylistTrackAPI,
-  IncomingVideoDataAPI,
+  IncomingPostVideoDataAPI,
 
   //CMS
   audioFormFieldStateIF,

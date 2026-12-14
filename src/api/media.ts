@@ -69,12 +69,18 @@ export type PhotoDataMYSQL = {
   alt: string
 }
 
-export type IncomingVideoDataAPI = {
+export type IncomingPostVideoDataAPI = {
   id: number | null
   youtubeCode: string
-  thumbnail_id: number
+  thumbnailUploadPath: {
+    currPref: '' | 'saved' | 'defaultYT' | 'custom'
+    defaultYT: string
+    custom: string
+    saved: string
+  }
   caption: string
 }
+
 export type VideoDataAPI = {
   id: number
   youtubeCode: string

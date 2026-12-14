@@ -1,5 +1,5 @@
 import { BiographyItemAPI, BlogItemAPI, EventGroupAPI } from "../../api"
-import { PlaylistItemAPI } from "../../api/media"
+import { IncomingPostVideoDataAPI, PlaylistItemAPI } from "../../api/media"
 import { initialFormStates } from "../states"
 
 
@@ -15,7 +15,7 @@ type OutboundTransformedPhotos = FormData | {
   id: number
 }
 type OutboundTransformerPlaylists = PlaylistItemAPI
-type OutboundTransformedVideos = FormData | OutboundTransformedVideoNotFormData
+type OutboundTransformedVideos = FormData | IncomingPostVideoDataAPI
 type OutboundTransformedVideoNotFormData = {
   id: number
   youtubeCode: string

@@ -66,7 +66,7 @@ export type IncomingEventListingAPI = {
   id: number | null
   dateTime: string
   location: EventLocationAPI
-  eventGroupingId: number
+  eventGroupingId: number | null
   link: string
 }
 
@@ -74,7 +74,7 @@ export type EventListingMYSQL = {
   id: number
   dateTime: string
   location: string
-  eventGroupingId: number
+  eventGroupingId: number 
   link: string
 }
 
